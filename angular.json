@@ -21,11 +21,26 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input": "public"
+                "input": "public",
+                "output": "/"
+              },
+              {
+                "glob": "**/*",
+                "input": "src/assets",
+                "output": "/assets"
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "public/vendor/bootstrap/bootstrap.min.css",
+              "public/vendor/owlcarousel/owl.carousel.min.css",
+              "public/css/style.min.css"
+            ],
+            "scripts": [
+              "public/vendor/bootstrap/popper.min.js",
+              "public/vendor/bootstrap/bootstrap.min.js",
+              "public/vendor/owlcarousel/owl.carousel.min.js",
+              "public/js/app.min.js"
             ]
           },
           "configurations": {
